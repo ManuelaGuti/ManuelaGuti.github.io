@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jardín Infantil Niños Brillantes</title>
+
+<style>
+
+/* SCROLL SUAVE */
+html{
+scroll-behavior:smooth;
+}
+
+/* ESTILO GENERAL */
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#f4f9ff;
+text-align:center;
+}
+
+/* MENÚ */
+nav{
+background:#ffd54f;
+padding:15px;
+position:fixed;
+width:100%;
+top:0;
+display:flex;
+justify-content:center;
+gap:30px;
+z-index:1000;
+}
+
+nav a{
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+
+/* HEADER */
+header{
+margin-top:60px;
+position:relative;
+}
+
+header img{
+width:100%;
+height:400px;
+object-fit:cover;
+}
+
+.header-text{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:rgba(0,0,0,0.5);
+color:white;
+padding:25px;
+border-radius:10px;
+max-width:600px;
+}
+
+/* SECCIONES */
+section{
+max-width:900px;
+margin:auto;
+padding:80px 20px;
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+section.show{
+opacity:1;
+transform:translateY(0);
+}
+
+section p{
+line-height:1.7;
+font-size:17px;
+}
+
+/* GALERÍA */
+.galeria{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+margin-top:30px;
+}
+
+.tarjeta{
+width:220px;
+background:white;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+overflow:hidden;
+cursor:pointer;
+transition:0.3s;
+}
+
+.tarjeta:hover{
+transform:scale(1.05);
+}
+
+.tarjeta img{
+width:100%;
+height:150px;
+object-fit:cover;
+}
+
+.tarjeta p{
+padding:10px;
+font-weight:bold;
+}
+
+/* FORMULARIO */
+
+.formulario{
+margin-top:30px;
+display:flex;
+justify-content:center;
+}
+
+form{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+width:100%;
+max-width:500px;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+form input,
+form select,
+form textarea{
+padding:12px;
+border:1px solid #ccc;
+border-radius:8px;
+font-size:16px;
+outline:none;
+transition:0.3s;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus{
+border-color:#ff9800;
+box-shadow:0 0 8px rgba(255,152,0,0.4);
+}
+
+form button{
+background:#ff9800;
+color:white;
+border:none;
+padding:12px;
+border-radius:8px;
+cursor:pointer;
+font-size:16px;
+transition:0.3s;
+}
+
+form button:hover{
+background:#f57c00;
+transform:scale(1.03);
+}
+
+/* BOTÓN ARRIBA */
+#btnTop{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#ff9800;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:50px;
+cursor:pointer;
+display:none;
+}
+
+/* FOOTER */
+footer{
+background:#333;
+color:white;
+padding:20px;
+margin-top:40px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+}
+
+.tarjeta{
+width:90%;
+}
+
+form{
+width:90%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav id="menu">
+<a href="#inicio">Inicio</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#servicios">Servicios</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<header id="inicio">
+
+<img src="niños.jpg" alt="Jardín Infantil">
+
+<div class="header-text">
+<h1>Jardín Infantil Niños Brillantes</h1>
+<p>Educación basada en la metodología Montessori</p>
+</div>
+
+</header>
+
+<section id="nosotros">
+
+<h2>Nosotros</h2>
+
+<p><strong>Misión:</strong> Brindar educación de calidad que fomente la autonomía, creatividad y desarrollo integral de los niños.</p>
+
+<p><strong>Visión:</strong> Ser un jardín infantil reconocido por su innovación educativa y formación basada en valores.</p>
+
+<p><strong>Objetivo:</strong> Desarrollar habilidades cognitivas, emocionales y sociales mediante actividades educativas y recreativas.</p>
+
+</section>
+
+<section id="servicios">
+
+<h2>Servicios</h2>
+
+<div class="galeria">
+
+<div class="tarjeta" onclick="alert('Estimulación temprana para el desarrollo de habilidades.')">
+<img src="ESTIMULACION.jpg">
+<p>Estimulación Temprana</p>
+</div>
+
+<div class="tarjeta" onclick="alert('Actividades artísticas que fomentan la creatividad.')">
+<img src="ARTES.jpg">
+<p>Arte y Creatividad</p>
+</div>
+
+<div class="tarjeta" onclick="alert('Aprendizaje mediante juegos educativos.')">
+<img src="juegos.jpg">
+<p>Juegos Didácticos</p>
+</div>
+
+<div class="tarjeta" onclick="alert('Primeros procesos de lectura y escritura.')">
+<img src="lectoes.jpg">
+<p>Lectoescritura</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contacto">
+
+<h2>Contáctenos</h2>
+
+<p><strong>Teléfono:</strong> 300 123 4567</p>
+<p><strong>Dirección:</strong> Barranquilla, Colombia</p>
+
+<div class="formulario">
+
+<form onsubmit="enviarFormulario(event)">
+
+<input type="text" placeholder="Nombre completo" required>
+
+<input type="email" placeholder="Correo electrónico" required>
+
+<input type="tel" placeholder="Teléfono">
+
+<select required>
+<option value="">Seleccione un servicio</option>
+<option>Estimulación Temprana</option>
+<option>Arte y Creatividad</option>
+<option>Lectoescritura</option>
+<option>Juegos Educativos</option>
+</select>
+
+<textarea placeholder="Escribe tu mensaje aquí..." rows="5"></textarea>
+
+<button type="submit">Enviar Información</button>
+
+</form>
+
+</div>
+
+</section>
+
+<button id="btnTop" onclick="topFunction()">↑</button>
+
+<footer>
+<p>© 2026 Jardín Infantil Niños Brillantes</p>
+<p>Manuela Gutierrez</p>
+</footer>
+
+<script>
+
+/* ANIMACIÓN DE SECCIONES */
+
+const sections=document.querySelectorAll("section");
+
+window.addEventListener("scroll",()=>{
+
+sections.forEach(sec=>{
+
+const top=sec.getBoundingClientRect().top;
+
+if(top<window.innerHeight-100){
+sec.classList.add("show");
+}
+
+});
+
+});
+
+/* BOTÓN VOLVER ARRIBA */
+
+const btn=document.getElementById("btnTop");
+
+window.onscroll=function(){
+
+if(document.body.scrollTop>300 || document.documentElement.scrollTop>300){
+
+btn.style.display="block";
+
+}else{
+
+btn.style.display="none";
+
+}
+
+};
+
+function topFunction(){
+
+document.body.scrollTop=0;
+
+document.documentElement.scrollTop=0;
+
+}
+
+/* FORMULARIO INTERACTIVO */
+
+function enviarFormulario(event){
+
+event.preventDefault();
+
+alert("Formulario enviado correctamente 🌟");
+
+}
+
+</script>
+
+</body>
+</html>
